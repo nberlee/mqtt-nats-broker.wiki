@@ -1,0 +1,1 @@
+Generated from [`docs/`](https://github.com/nberlee/mqtt-nats-broker/tree/ecbe1a55100d8c258e3bd26aa1d737d524fb8e68/docs) at release `v0.1.0-alpha.1` (commit `ecbe1a55100d`). Edits made in the wiki are overwritten when the next release is published.
